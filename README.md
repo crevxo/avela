@@ -2,7 +2,7 @@
 
 # Avela
 
-A voice assistant that uses your Mac with you. Say what you want, and it looks at the screen, moves its own pointer, clicks and types.
+An open source alternative to OpenAI’s Skydive: a voice assistant that uses your Mac with you. Say what you want, and it looks at the screen, moves its own pointer, clicks and types.
 
 This is an early version, so keep an eye on what it does.
 
@@ -58,3 +58,5 @@ Avela updates itself while you aren’t using it. It only takes an update that i
 ## Bugs
 
 Open an [issue](../../issues). This has run mostly on one Mac, so real reports are useful.
+
+Avela is an independent project and isn’t affiliated with OpenAI.

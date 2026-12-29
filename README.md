@@ -28,6 +28,12 @@ Press ⌃Space or click Avela in the Dock, then talk.
 
 Ask “what can you do?” for more examples. Say “open your settings” to change the AI, the mouse speed, the sounds and more.
 
+## When Claude reaches its limit
+
+In Settings, select Claude Code and turn on **Use ChatGPT at Claude’s limit** to use your signed-in ChatGPT plan as a backup. This is off by default. During fallback, your request, screen images and any context included with the request go to ChatGPT. Avela won’t repeat a request if Claude already started acting on your Mac.
+
+Avela tries Claude again on the first request after the reset time Claude reports. If there’s no reset time, it waits an hour. You can turn off fallback to return to Claude immediately.
+
 ## Claude Code chats
 
 Avela can work with the Claude Code chats saved on your Mac, whichever AI you use. Turn on **Claude Code chats** in its settings, then ask:

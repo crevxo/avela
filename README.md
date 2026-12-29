@@ -18,9 +18,13 @@ Press ⌃Space or click Avela in the Dock, then talk.
 
 - “Scroll down”, “new tab”, “split screen”, “click” and “again” happen at once, without the AI.
 - For anything longer, it works through the steps in the apps you already have open.
+- Keep talking while it works. It works in what belongs to the task and does anything else afterward.
+- With the ChatGPT plan or Claude Code, it can start on the first part of what you say before you finish. For Claude Code, you can turn this off in the settings.
+- “Undo that” takes back what Avela did last, where the app allows it. A sent message can’t be taken back.
+- “Remember that Sam means Sam Ortiz” is kept for later. Say “what do you remember?” to see or delete it.
 - It can also answer on the screen, with notes, sketches and arrows.
 - Before it sends, pays or deletes, it asks. Press Tab for yes. If you don’t answer, it cancels. It can miss a step that isn’t labeled clearly.
-- Press Escape to stop it.
+- Press Escape or say “stop” to stop it.
 
 Ask “what can you do?” for more examples. Say “open your settings” to change the AI, the mouse speed, the sounds and more.
 
@@ -71,6 +75,8 @@ Your speech becomes text on your Mac, unless you turn on Live. While Avela works
 Password fields are blacked out first, and so are windows Avela can’t check in time. Some apps don’t say where their password fields are, so close anything private. Avela doesn’t type passwords. You do that yourself.
 
 Avela can’t read your Claude Code chats until you turn that on. Then it looks through them when you ask about one, and the parts it finds go to the AI you chose. It hides API keys and passwords it recognizes, but it can miss some.
+
+What you ask Avela to remember is kept on your Mac and goes to the AI you chose with each request.
 
 API keys are kept in your keychain.
 

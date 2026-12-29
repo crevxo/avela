@@ -4,7 +4,9 @@
 
 Avela is an open source alternative to OpenAI’s Skydive. Tell your Mac what you want, and Avela looks at the screen, moves its own pointer, clicks and types.
 
-It works with the AI you prefer: your ChatGPT plan, Claude, Gemini, OpenAI, Grok, OpenRouter, or a model on your own Mac.
+![Avela checking an email, with a prompt that says Tab to send](preview.png)
+
+It works with the AI you prefer: your ChatGPT plan, Claude Code, Claude, Gemini, OpenAI, Grok, OpenRouter, or a model on your own Mac.
 
 [**Download Avela**](../../releases/latest/download/Avela.dmg) for Apple silicon Macs with macOS 26 or later.
 
@@ -27,11 +29,14 @@ Say “open your settings” to change the AI, the mouse speed, the sounds and m
 | AI | What you need |
 | --- | --- |
 | ChatGPT plan | The ChatGPT app or the Codex CLI, signed in |
-| Claude, Gemini, OpenAI, Grok, OpenRouter | An API key, billed by that company |
+| Claude Code | Claude Code, signed in. It uses your Claude subscription, and there’s a risk (see below) |
+| Claude API, Gemini, OpenAI, Grok, OpenRouter | An API key, billed by that company |
 | On this Mac | Ollama or LM Studio, with a model that sees images and uses tools |
 | Another service | An address that works with the OpenAI chat API |
 
 The ChatGPT plan has had the most testing. The others are new.
+
+**Claude Code or Claude API?** They reach the same models. Claude Code uses your Claude subscription. The Claude API needs a key and is billed separately. Anthropic says other apps should use an API key, not your subscription, and it could limit your account for using Claude Code here. If that worries you, choose the Claude API.
 
 Live is separate and optional. It hears you directly and reacts while you’re still talking. It needs an OpenAI API key, and it stops at the monthly limit you set.
 

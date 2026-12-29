@@ -22,7 +22,19 @@ Press ⌃Space or click Avela in the Dock, then talk.
 - Before it sends, pays or deletes, it asks. Press Tab for yes. If you don’t answer, it cancels. It can miss a step that isn’t labeled clearly.
 - Press Escape to stop it.
 
-Say “open your settings” to change the AI, the mouse speed, the sounds and more.
+Ask “what can you do?” for more examples. Say “open your settings” to change the AI, the mouse speed, the sounds and more.
+
+## Claude Code chats
+
+Avela can work with the Claude Code chats saved on your Mac, whichever AI you use. Turn on **Claude Code chats** in its settings, then ask:
+
+- “Copy the essay from my Claude chat and paste it here.” It copies the text word for word.
+- “Ask my essay chat for a shorter ending.” It opens the chat in the Claude app, sends your message and tells you what Claude says.
+- “Start a new Claude chat about my trip.”
+
+When Claude sends a picture in its reply, it appears in the corner of your screen. Click it to open it.
+
+Chats on claude.ai aren’t saved on your Mac, so Avela reads those from the screen.
 
 ## Choosing an AI
 
@@ -57,6 +69,8 @@ Avela then walks you through three permissions: Accessibility to click and type,
 Your speech becomes text on your Mac, unless you turn on Live. While Avela works on a request, it sends pictures of your screen to the AI you chose. With a model on your Mac, they stay there.
 
 Password fields are blacked out first, and so are windows Avela can’t check in time. Some apps don’t say where their password fields are, so close anything private. Avela doesn’t type passwords. You do that yourself.
+
+Avela can’t read your Claude Code chats until you turn that on. Then it looks through them when you ask about one, and the parts it finds go to the AI you chose. It hides API keys and passwords it recognizes, but it can miss some.
 
 API keys are kept in your keychain.
 

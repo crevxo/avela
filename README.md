@@ -24,6 +24,7 @@ Press ⌃Space or click Avela in the Dock, then talk.
 - “Remember that Sam means Sam Ortiz” is kept for later. Say “what do you remember?” to see or delete it.
 - It can also answer on the screen, with notes, sketches and arrows.
 - It asks before it pays or deletes, and before it sends something you didn’t clearly tell it to send. For several things at once, it asks once. Press Tab or say yes. Paying always needs Tab. If you don’t answer, it cancels. It can miss a step that isn’t labeled clearly, and it doesn’t double-check who a message goes to.
+- It can work in a window behind yours while you use another app. This is new, and you can turn it off in Settings under **Work in the background**.
 - Press Escape or say “stop” to stop it.
 
 Ask “what can you do?” for more examples. Say “open your settings” to change the AI, the mouse speed, the sounds and more.
